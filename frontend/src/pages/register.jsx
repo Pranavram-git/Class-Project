@@ -40,7 +40,7 @@ function Register() {
         {...register("age")}
       />
       <p className="text-red-500">{errors.age?.message}</p>
-
+       
       <button
   type="submit"
   className="w-full bg-gradient-to-r from-green-500 to-emerald-600 hover:from-green-400 hover:to-emerald-500 text-white font-bold py-2.5 rounded-lg shadow-lg shadow-green-500/30 transition duration-200 cursor-pointer mt-2"
