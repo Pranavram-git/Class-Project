@@ -1,7 +1,7 @@
 function Settings() {
   return (
     <div>
-     features and custom
+     sample datas
     </div>
   );
 }
