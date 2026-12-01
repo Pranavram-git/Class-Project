@@ -1,7 +1,7 @@
 function Clients() {
   return (
     <div>
-     persons
+     persons and clients
     </div>
   );
 }

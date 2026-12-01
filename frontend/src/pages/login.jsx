@@ -8,6 +8,7 @@ function Login() {
       username:"",
       password:"",
     });
+    
     function handlesubmit(e){
       e.preventDefault();
       const registerdata = location.state;
@@ -18,6 +19,7 @@ function Login() {
         state: logindata,
       });
     }
+
      else{
         console.log(" unaku kannu teriuma tetriyatha '<.>', terium na correct a enter pannu")
      }
@@ -30,7 +32,6 @@ function Login() {
       })
     }
       
-    
 return (
   <div className="flex flex-col items-center justify-center min-h-screen bg-slate-100 text-center">
   <h1 className="text-2xl font-bold text-purple-600 mb-4">Login Page</h1>
