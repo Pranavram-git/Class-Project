@@ -36,7 +36,7 @@ return (
   <h1 className="text-2xl font-bold text-purple-600 mb-4">Login Page</h1>
 
   <form onSubmit={handlesubmit} className="flex flex-col items-center gap-3">
-    {/* Box containing labels, inputs, AND the login button */}
+   
     <div className="flex flex-col items-center gap-3 bg-white border border-slate-200 p-6 rounded-lg shadow">
       <div className="flex flex-col items-center gap-1">
         <label className="text-sm font-semibold text-gray-700">UserName</label>
