@@ -1,7 +1,7 @@
 function Team() {
   return (
     <div>
-     members 
+     do ur job well
     </div>
   );
 }

@@ -1,7 +1,7 @@
 function Project() {
   return (
     <div>
-     Project
+     my project 
     </div>
   );
 }

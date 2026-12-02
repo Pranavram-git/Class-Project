@@ -9,7 +9,7 @@ function Register() {
     });
      function onsubmit(data){
         console.log(data)
-        alert("registeration successful daw nanba 🗿🗿")
+        alert("registeration successful go ahead 🗿🗿")
         navigate("/login",{
             state:data,
         });
