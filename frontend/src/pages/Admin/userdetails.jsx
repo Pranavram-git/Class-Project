@@ -1,7 +1,7 @@
 function Details() {
     return ( 
         <div>
-            All Mighty Push
+            All Mighty Push 
         </div>
      );
 }
