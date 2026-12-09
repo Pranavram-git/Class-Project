@@ -1,7 +1,7 @@
 function Clients() {
   return (
     <div>
-     persons and clients
+     we were bears
     </div>
   );
 }
